@@ -4,7 +4,7 @@ A responsive, four-page website for Taylor Brothers Hot Dog Stand in Visalia, Ca
 
 **Live site:** https://darko16z0.github.io/Taylor-bros-hot-dogs-website/
 
-!\[Home page on desktop](screenshots/home-desktop.png)
+\[Home page on desktop](screenshots/home-desktop.png)
 
 ## About the Restaurant
 
