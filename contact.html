@@ -4,28 +4,31 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Find Us | Taylor Brothers Hot Dog Stand</title>
+  <meta name="description" content="Address, hours, phone number and map for Taylor Brothers Hot Dog Stand, 206 N Encina St, Visalia, CA.">
+  <link rel="icon" href="images/hot-dogs-drive-in-logo.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to main content</a>
   <header class="site-header">
     <nav class="site-nav">
       <a class="nav-logo" href="index.html">Taylor Brothers</a>
-      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
-      <ul class="nav-links">
+      <button class="nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">&#9776;</button>
+      <ul class="nav-links" id="nav-links">
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="menu.html">Menu</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
       </ul>
     </nav>
   </header>
-  <main>
+  <main id="main">
     <h1>Find Us</h1>
-    <img src="images/storefront.jpg" alt="The Taylor Brothers stand from across the parking lot">
+    <img src="images/storefront.jpg" width="1000" height="783" alt="The Taylor Brothers stand from across the parking lot">
 
     <section>
       <h2>Contact info</h2>
@@ -38,7 +41,7 @@
 
     <section>
       <h2>Hours</h2>
-      <p>Monday to Thursday: 10:00 AM to 10:00 PM<br>Friday and Saturday: 10:00 AM to 10:00 PM<br>Sunday: Closed</p>
+      <p>Monday to Saturday: 10:00 AM to 10:00 PM<br>Sunday: Closed</p>
     </section>
 
     <section>

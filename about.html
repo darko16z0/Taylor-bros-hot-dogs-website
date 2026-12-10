@@ -4,32 +4,35 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Our Story | Taylor Brothers Hot Dog Stand</title>
+  <meta name="description" content="The story of Taylor Brothers Hot Dog Stand: three generations of the Taylor family serving Visalia since 1952.">
+  <link rel="icon" href="images/hot-dogs-drive-in-logo.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to main content</a>
   <header class="site-header">
     <nav class="site-nav">
       <a class="nav-logo" href="index.html">Taylor Brothers</a>
-      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
-      <ul class="nav-links">
+      <button class="nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">&#9776;</button>
+      <ul class="nav-links" id="nav-links">
         <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
+        <li><a href="about.html" aria-current="page">About</a></li>
         <li><a href="menu.html">Menu</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
   </header>
-  <main>
+  <main id="main">
     <h1>Our Story</h1>
 
     <!-- History -->
     <section>
       <h2>Since 1952</h2>
-      <img src="images/stand-front-view.jpg" alt="Front view of the Taylor Brothers walk-up window">
+      <img src="images/stand-front-view.jpg" width="1000" height="753" alt="Front view of the Taylor Brothers walk-up window">
       <p>Taylor Brothers Hot Dog Stand opened in Visalia in 1952. It was started by the grandfather and great uncle of the current owner, and it began a couple of blocks away at Maple Avenue and Union Street. In 1988 it moved to its current spot on N Encina St.</p>
     </section>
 
@@ -54,7 +57,7 @@
         <li>A short menu and low prices</li>
         <li>The same old-school feel and neon sign for decades</li>
       </ul>
-      <img class="about-logo" src="images/hot-dogs-drive-in-logo.png" alt="Hot Dogs Drive In logo with a spotted dog above the words">
+      <img class="about-logo" loading="lazy" src="images/hot-dogs-drive-in-logo.png" width="223" height="272" alt="Hot Dogs Drive In logo with a spotted dog above the words">
     </section>
 
     <!-- Timeline -->
